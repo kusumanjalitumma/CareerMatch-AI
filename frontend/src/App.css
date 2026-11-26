@@ -1,0 +1,459 @@
+/* =========================================
+   GLOBAL
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #eef2ff,
+    #f8fafc,
+    #e0f2fe
+  );
+  color: #1e293b;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+
+/* =========================================
+   MAIN APP
+========================================= */
+
+.app {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 40px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.app > h1 {
+  text-align: center;
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #4f46e5;
+}
+
+.app > p:first-of-type {
+  text-align: center;
+  color: #64748b;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.app h3 {
+  max-width: 700px;
+  margin: 28px auto 12px;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+
+/* =========================================
+   OPPORTUNITY TYPE BUTTONS
+========================================= */
+
+.app h3 + div {
+  max-width: 700px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.app button {
+  border: none;
+  border-radius: 10px;
+
+  padding: 11px 18px;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  background: #f1f5f9;
+  color: #334155;
+
+  transition: 0.2s ease;
+}
+
+.app button:hover {
+  background: #e0e7ff;
+  color: #4338ca;
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   SELECTED OPPORTUNITY
+========================================= */
+
+.app h3 + div + p {
+  max-width: 700px;
+  margin: 15px auto;
+
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.app input {
+  display: block;
+
+  width: 100%;
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  padding: 14px 16px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+
+  background: white;
+
+  font-size: 15px;
+
+  outline: none;
+
+  transition: 0.2s ease;
+}
+
+.app input:focus {
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.app input::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================
+   FIND OPPORTUNITIES BUTTON
+========================================= */
+
+.app > button {
+  display: block;
+
+  margin: 30px auto;
+
+  padding: 14px 28px;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed
+  );
+
+  color: white;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  box-shadow:
+    0 8px 20px rgba(79, 70, 229, 0.25);
+
+  transition: 0.2s ease;
+}
+
+.app > button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 12px 25px rgba(79, 70, 229, 0.3);
+}
+
+.app > button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.app p[style*="red"] {
+  max-width: 700px;
+
+  margin: 20px auto;
+
+  padding: 12px;
+
+  text-align: center;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+
+  border-radius: 8px;
+
+  color: #dc2626 !important;
+}
+
+
+/* =========================================
+   LOADING MESSAGE
+========================================= */
+
+.app p {
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   RESULTS HEADER
+========================================= */
+
+.app h2 {
+  text-align: center;
+
+  font-size: 30px;
+
+  margin-top: 50px;
+  margin-bottom: 8px;
+
+  color: #1e293b;
+}
+
+.app h2 + p {
+  text-align: center;
+
+  color: #64748b;
+
+  margin-bottom: 30px;
+}
+
+
+/* =========================================
+   RESULT AREA
+========================================= */
+
+.app h2 ~ div {
+  max-width: 900px;
+
+  margin: 25px auto;
+
+  background: white;
+
+  border-radius: 18px;
+
+  padding: 30px;
+
+  border: 1px solid #e2e8f0;
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+
+/* =========================================
+   JOB TITLES
+========================================= */
+
+.app h2 ~ div h3 {
+  color: #312e81;
+
+  font-size: 23px;
+
+  margin-top: 10px;
+  margin-bottom: 18px;
+}
+
+
+/* =========================================
+   JOB INFORMATION
+========================================= */
+
+.app h2 ~ div p {
+  color: #475569;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+}
+
+.app strong {
+  color: #1e293b;
+}
+
+
+/* =========================================
+   RELEVANCE SCORE
+========================================= */
+
+.app h2 ~ div p {
+  margin-bottom: 10px;
+}
+
+
+/* =========================================
+   AI ANALYSIS
+========================================= */
+
+.app h2 ~ div p strong {
+  color: #1e293b;
+}
+
+
+/* =========================================
+   APPLY LINK
+========================================= */
+
+.app a {
+  display: inline-block;
+
+  margin-top: 15px;
+
+  padding: 11px 18px;
+
+  border-radius: 9px;
+
+  background: #eef2ff;
+
+  color: #4338ca;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: 0.2s ease;
+}
+
+.app a:hover {
+  background: #4f46e5;
+
+  color: white;
+
+  transform: translateY(-1px);
+}
+
+
+/* =========================================
+   HORIZONTAL LINE
+========================================= */
+
+.app hr {
+  border: none;
+
+  border-top: 1px solid #e2e8f0;
+
+  margin: 30px 0;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .app {
+    width: 95%;
+
+    padding: 20px;
+
+    margin: 20px auto;
+  }
+
+  .app > h1 {
+    font-size: 32px;
+  }
+
+  .app > p:first-of-type {
+    font-size: 15px;
+  }
+
+  .app h3 {
+    font-size: 17px;
+  }
+
+  .app h3 + div {
+    flex-direction: column;
+  }
+
+  .app h3 + div button {
+    width: 100%;
+  }
+
+  .app input {
+    width: 100%;
+  }
+
+  .app h2 {
+    font-size: 25px;
+  }
+
+  .app h2 ~ div {
+    padding: 20px;
+  }
+
+}
+/* =========================================
+   LOCATION SELECT
+========================================= */
+
+.location-select {
+  display: block;
+
+  width: 100%;
+  max-width: 700px;
+
+  margin: 8px auto 0;
+
+  padding: 14px 16px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+
+  background: white;
+  color: #24324a;
+
+  font-family: inherit;
+  font-size: 15px;
+
+  outline: none;
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.location-select:hover {
+  border-color: #6366f1;
+}
+
+.location-select:focus {
+  border-color: #6366f1;
+
+  box-shadow:
+    0 0 0 3px rgba(99, 102, 241, 0.12);
+}
